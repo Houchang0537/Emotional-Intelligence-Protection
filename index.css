@@ -1,0 +1,30 @@
+/* 春节高情商护体神器 - 自定义样式 */
+
+/* 主要样式已通过 Tailwind CSS 和 index.html 中的内联样式实现 */
+/* 此文件用于补充额外的自定义样式 */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 平滑滚动 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 优化触摸设备体验 */
+button {
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+/* 确保图片不会溢出 */
+img {
+  max-width: 100%;
+  height: auto;
+}
